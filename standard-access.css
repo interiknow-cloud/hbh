@@ -133,6 +133,7 @@
   font: 1rem/1.5 Arial, sans-serif;
 }
 .standard-legal-footer a { color: #73121c; text-decoration: underline; }
+.standard-legal-footer .access-contact { flex-basis: 100%; margin: 0; }
 .standard-legal-footer button, .standard-site #cookie-settings button {
   min-height: 44px;
   padding: .5rem .75rem;
