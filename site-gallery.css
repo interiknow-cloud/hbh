@@ -1,0 +1,44 @@
+.site-gallery-dialog {
+  position: fixed;
+  margin: auto;
+  border: 0;
+  border-radius: 8px;
+  padding: 42px 16px 16px;
+  width: max-content;
+  max-width: 94vw;
+  max-height: 94vh;
+  background: #171717;
+  color: #fff;
+}
+.site-gallery-dialog::backdrop { background: #000b; }
+.site-gallery-dialog img {
+  display: block;
+  max-width: 85vw;
+  max-height: 72vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: auto;
+}
+.site-gallery-dialog button {
+  cursor: pointer;
+  color: #fff;
+  background: #333;
+  border: 1px solid #777;
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+.site-gallery-dialog .gallery-close {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  padding: 0 10px;
+  font-size: 24px;
+}
+.site-gallery-dialog .gallery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+}
