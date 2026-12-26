@@ -1,3 +1,7 @@
+.site-gallery-link {
+  position: absolute;
+  inset: 0;
+}
 .site-gallery-dialog {
   position: fixed;
   margin: auto;
