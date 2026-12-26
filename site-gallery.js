@@ -14,7 +14,7 @@
   function showPhoto(next) {
     index = (next + links.length) % links.length;
     image.src = links[index].href;
-    image.alt = 'Project photo ' + (index + 1);
+    image.alt = links[index].dataset.caption || 'Project photo ' + (index + 1);
     count.textContent = (index + 1) + ' / ' + links.length;
   }
   links.forEach((link, position) => {

@@ -1,6 +1,6 @@
 (() => {
   const root = document.documentElement;
-  const cookiePath = new URL('.', location.href).pathname;
+  const cookiePath = new URL('.', document.currentScript.src).pathname;
   const cookieAge = 60 * 60 * 24 * 180;
   function readCookie(name) {
     try {
